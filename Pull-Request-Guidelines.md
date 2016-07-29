@@ -41,21 +41,21 @@ The reason for standards is simple.  In an environment where there are multiple 
 
 Ask yourself this.  If we have a set of rules, who decides which ones are important and must be obeyed and which ones can be ignored?  The individual submitting the PR?  Then we may as well have no standards at all.  The reviewer(s) of the code? Then we run into trouble with disagreement over which rules should be enforced and which ones should not.
 
-The only way to work with standards is to assume all rules are mandatory unless the standards explicitly says otherwise.  As a reviewer that is the only sensible way I can review code.  All coding standards must be obeyed, no exceptions.  That is not nit-picking it is just being pragmatic, its the only way standards can sensibly work.
+The only way to work with standards is to assume all rules are mandatory unless the standards explicitly says otherwise.  As a reviewer that is the only sensible way we can review code.  All coding standards must be obeyed, no exceptions.  That is not nit-picking it is just being pragmatic, it's the only way standards can sensibly work.
 
 ### What if I don't agree with the standards or a particular part of it?
 
-I will answer this in two parts, firstly and initially, it's tough.  The standards as they exist at the time you submit the PR are gospel, don't follow all the rules, the PR will not be accepted.  However, if you feel strongly enough about a particular rule being silly, pointless or that there is a better way, then open an issue for discussion.
+Initially, it's tough.  The standards as they exist at the time you submit the PR are gospel, don't follow all the rules, the PR will not be accepted.  However, if you feel strongly enough about a particular rule being silly, pointless or that there is a better way, then open an issue for discussion.
 
 CSE_JB has talked about producing a modified version of the airbnb javascript standard, but until we have such a document, the airbnb standard is what we follow, regardless of any rules you may not like.
 
 ### I think you have interpreted the standards incorrectly, what should I do?
 
-Challenge it.  We all make mistakes, and we may interpret or apply the standards incorrectly.  You will not be thought bad of for challenging a review even if ultimately we decided you are wrong.
+Challenge it.  We all make mistakes, and we may interpret or apply the standards incorrectly.  You will not be thought bad of for challenging a review even if ultimately we decide you are wrong.
 
 ### Can I ignore code review comments that fall outside of the standards?
 
-We would rather you don't ignore them outright but discuss, even if that is simply to disagree with the comment, at least consider what the reviewer has said or asked, they may even learn something from your response.
+We would rather you don't ignore them, but discuss, even if that is simply to disagree with the comment, at least consider what the reviewer has said or asked, they may even learn something from your response.
 
 ### If I simply refuse to make the changes necessary to conform to the standards what will happen?
 
