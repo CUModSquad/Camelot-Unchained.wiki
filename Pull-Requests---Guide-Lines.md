@@ -9,6 +9,7 @@ Ah, coding standards.  Love 'em, or hate 'em they exist and sometimes we have to
 We currently use the **Airbnb JavaScript and CSS Style Guides** for our standards.  In time we may produce our own modified version of these standards, but for now it is straight up airbnb.
 
 https://github.com/airbnb/javascript
+
 https://github.com/airbnb/css
 
 ### We love to hate them!
