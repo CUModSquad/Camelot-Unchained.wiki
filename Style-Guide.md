@@ -13,3 +13,28 @@ We mostly follow the [AirBnb](https://github.com/airbnb/javascript) JavaScript s
     import { client } from 'camelot-unchained';
     ```
 
+## Functions
+ * Declaration
+    Use an expression for member functions.
+
+    ```
+    // good
+    class foo {
+      public sayHello = () => { console.log('Hello'); }
+    }
+
+    // bad
+    class foo {
+      public sayHello() { console.log('Hello'); }
+    }
+    ```
+
+   Use a named function declaration outside of class scope.
+
+    ```
+    // good
+    function sayHello() { console.log('Hello'); }
+
+    // bad
+    const sayHello = () => console.log('Hello');
+    ```
