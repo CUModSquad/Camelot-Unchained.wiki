@@ -1,5 +1,18 @@
 #Guidelines for submitting PRs
 
+## The Review Process
+
+When you submit a PR, it will be reviewed by CSE and/or your peers. That review process will check your code for correctness and standards compliance, and is an on-going process of comments, critique and commit.  During this process, you can push new commits to your branch (correcting issues raised) and these will update the PR automatically.
+
+Once everyone is happy and the PR is ready to merge, you may be asked to squash your commits into one or more sensible commits.  This happens when there are a lot of small edits often with not really useful commit messages, for example
+
+   * merged
+   * line endings
+   * white space
+   * fix null reference
+
+Squashing, or rebasing your branch to have one main commit, keeps the history of the target repository nice and clean.
+
 ## Coding Standards
 
 Ah, coding standards.  Love 'em, or hate 'em they exist and sometimes we have to adhere to them.  When submitting PRs to CSE repositories they must conform to the coding standards defined by CSE, otherwise the PR quite simply will not be accepted.
