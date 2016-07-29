@@ -4,6 +4,7 @@ We mostly follow the [AirBnb](https://github.com/airbnb/javascript) JavaScript s
 
 ## WhiteSpace
 * Braces
+
     Do not put a space between curly braces when using object destructuring, or inline declarations of objects.
 
     ```js
@@ -15,6 +16,7 @@ We mostly follow the [AirBnb](https://github.com/airbnb/javascript) JavaScript s
 
 ## Functions
  * Declaration
+
     Use an expression for member functions.
 
     ```
